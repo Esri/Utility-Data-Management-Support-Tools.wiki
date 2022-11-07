@@ -4,6 +4,12 @@
 - Q: The case we presented to you, the creation of electric circuits - what kind of trace would you use here to get the desired result?
   - A: You need to define it, I would guess a find connected trace with barriers at the items that enter the substation.  
 
+## Debugging
+- You can enable the debug log, but pasting the following code in the python window
+```py
+l = logging.getLogger('udms')
+l.setLevel('DEBUG')
+```
 
 ## Build Starting Points
 - Q: This also includes the “starting points table schema” you mentioned - this is the point feature class "UN_Temp_Starting_Points" in the FGDB "Default.gdb", correct?
