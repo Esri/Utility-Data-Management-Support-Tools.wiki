@@ -7,8 +7,7 @@
 ## Debugging
 - You can enable the debug log, but pasting the following code in the python window
 ```py
-l = logging.getLogger('udms')
-l.setLevel('DEBUG')
+import logging;logging.getLogger('udms').setLevel('DEBUG')
 ```
 
 ## Build Starting Points
